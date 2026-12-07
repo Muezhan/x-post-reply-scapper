@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "X research capture",
+  "version": "1.0",
+  "description": "Records the post and replies already shown on screen. Sends nothing anywhere.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["parser.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Private: login session, raw handles/URLs, hash salt
+browser_profile/
+data/
+*.db
+*.db-*
+*.salt
+.env
+
+# Exports contain verbatim reply text
+*.csv
+*.xlsx
+
+# Local environment and model outputs
+.venv/
+__pycache__/
+models/
+CLAUDE.md

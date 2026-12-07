@@ -1,0 +1,14 @@
+# Install the CUDA build of PyTorch FIRST, or Windows gets the CPU-only one:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+
+# Scraping and data
+playwright==1.65.3
+pandas==3.1.2
+
+# Image descriptions (image_to_text.py). Pin versions once it runs.
+torch
+torchvision
+transformers
+accelerate
+bitsandbytes
+pillow
